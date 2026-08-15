@@ -1,3 +1,5 @@
+
+
 # Npie-Agent-Skills
 
 > 🧑‍🎨 嗯哌AI (NpieAI) 的 Claude Code Skills 集合 — 把「聪明的大脑」变成「可复用的自动化工具」。
@@ -105,6 +107,7 @@ Npie-Agent-Skills/
 
 ```bash
 git clone https://github.com/BannyLon/Npie-Agent-Skills.git
+cd Npie-Agent-Skills
 
 # 安装 Skill（以 wechat-automator 为例）
 cp -r skills/wechat-automator ~/.claude/skills/wechat-automator/
